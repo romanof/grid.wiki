@@ -102,7 +102,7 @@ Interaction flow:
 
 As another most common way of exploration, grid will use activity notification feed as it’s used on most of current social networks. This feed will be limited to notification on signals where this neuron was actively participating, to encourage other ways of exploration described above.
 
-# Library
+## Library
 
 As grid will generate more and more data, we should enable simple indexing of content and allow neurons to use index data search as another way of exploration (implementation: any existing search engine). Also it can be used to attract interest to grids signals from the outside (allow google to index grid). 
 
