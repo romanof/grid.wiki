@@ -1,6 +1,6 @@
-# Why?
+### Why?
 
-## Transmission / Balance
+#### Transmission / Balance
 
 Think about the balance of energy in our world. It has been proven by physicists, priests and general human rational that energy is balanced. We have countless examples: from third Newton's law to concept of evil & good in human morale. We tend to believe in yet another form of balance: balance of “input & output” or “taking and giving”. If you keep this balance in mind and try to answer such question: is humanity as living organism currently balanced in all of the aspects of its development? There is no obvious answer and question itself calls for a lot of speculation, so let’s try to limit all aspects to a single one - intellectual. Why would anyone apply such limitation? - Cause we believe that there’re two leading courses of development that guide and direct all of the others: intellectual and spiritual. They are interconnected and hard to distinguish from each other, but yet there’s a general pattern - spiritual development tends to be more individual, where intellectual has more generalities and common patterns. So it should be easier to tackle and has more potential impact. 
 
@@ -8,7 +8,7 @@ But where do we see the problem with current humanity intellectual development b
 
 We feel like the answer is No, and humanity is currently limited in its ability to intellectually create as a united organism. And it is currently leaning towards ‘getting’ more than ‘giving back’, which disrupts the energy balance of the overall system. That’s why we want to build a technology, that will help us to develop and move forward as a united intellectually balanced organism.
 
-## Сapacity / Storage
+#### Сapacity / Storage
 
 How many times in your life were you in a situation that you just can’t remember something? You almost certain that it’s somewhere there in your mind and you know that you definitely knew this, you can even remember how did you learn this piece of data. But you just can’t get it back.. You may even eventually remember what it was, but it’s just not from the top of your head. This effect very closely corresponds with computer science analogies, such as dynamic and persistent memory. But can we develop abilities to consciously determine what do we want to keep in our dynamic memory or new ways to fetch data from distant memories faster?
 
@@ -16,15 +16,15 @@ We also frequently experience same computer science issues but with our energy c
 
 As one of the core parts of this project, we want to develop new ways of enlightening individual intellects and give them access to much bigger intellectual capacities. So they would be able to tackle even hardest of ideas and completely unbound humanity imagination.
 
-## Resonance / Vibrance 
+#### Resonance / Vibrance 
 
 Can you remember the last time you got shivers from hearing or reading some new idea and you started visualising it almost immediately? What do you think actually happened there on a physical level? To answer that, lets start from the beginning: you perceived some information and you brain interpreted it. That probably can explain visualization, since after you finished interpretation, this data matched with some of you memories that could be visual. And you can even simply explain shivers by enlightening of some parts of your brain that are responsible for physical reactions, based on memories related to this idea.. But what if you were reading science fiction about some life form in a far-far galaxy, why this information has the same effect even though you have no memories of it? And also when you tell your close friend about it and he “gets it” - the effect multiplies! We believe that transmission of information can be described as a transmission of  energy and maybe even electromagnetic energy, since our brain neurons generate electrical impulses when they light up. Since we assumed that this is a electromagnetic wave - it should also comply with general laws of physics and be able to resonate. Would that waves vibrance explain all of the effects described above? That lead us to believe that intellects are able to resonate with each other through ideas and thoughts, which helps to develop both owners and artifacts. We’re determined to build a platform that will help intellects to experience such vibrance effects on a consistent bases and simplify access to potentially resonating ideas.
 
-## Intellectual communism
+#### Intellectual communism
 
 Sometimes we meet people, who say “It was so nice talking to you, it’s unfortunate that I can’t discuss this with many others. They don’t understand me”. If you look at this statement from a culturological perspective, that makes perfect sense. Current western society values are built around individualism, competition and financial profit. That’s why many people are developing in isolation from each other and it seems natural to us. What if it’s not? - There are many other forms of society relations that successfully exist even now (e.g: India or Japan). For many years humanity was fantasizing about ideas of perfect society models, where each individual could determine its own development path and fulfill it, in the same time bringing best value to the society and getting necessary support from it (e.g: “World of the Sun” utopia by Strugatsky brothers). One may say, that there’s already failed examples of such fantasies (like USSR and their attempt to build communism), but what if we apply such development concept to our intellectual development first and use latest technology for this? - We may stop feeling lonely for once and try to change the way we think, before changing the way we live.
 
-# What?
+### What?
 
 Lets try to think about how our brain(5) works. If we simplify it to a certain extent, it’ll end up as a N number of neurons(1), that generate signals(2) and connected to each other through synapses(3) into nodes(4). This structure was developed over thousands of years and is a current best solution that evolution presented to us. 
 Since we’re going to be iterating around this concept through the rest of the document, we believe it makes sense to elaborate on the definitions above to get a better feeling of the structure:
@@ -42,7 +42,7 @@ There’s obviously no existing solution for building synapses, otherwise humani
 
 Then implementation of this concept becomes simple and obvious - we need to build a platform (currently technological) that will enable a massive electromagnetic synapse creation, allow “neurons” to freely transmit and generate signals (“taking & giving” balance) and will potentially lead to new resonation appearances.
 
-# How?
+### How?
 
 What’s the closest known model for natural development of neurons potential and new synapses between them? First thing that comes to my mind - is my mind, as it was described in a section above. So high-level implementation of the concept would be a simulation of human brain behavior - we would like to call it “grid”.
 What is neuron in this mind? - everyone one of us. Every individual will act as a “neuron” and will develop its own potential within a grid. That concept seem very simple, but it applies certain behavior limitations to an individual. Those limitations are as simple as - acting at the best ability to enlighten own and grid’s intellectual potential. But as you may understand, such behavior require certain level of selfishness and altruism, that neuron is personally responsible to bring to the grid. 
@@ -53,7 +53,7 @@ How to enable fluid evolution of this concept? - As soon as we have a technical 
 
 
 
-# Epilog
+### Epilog
 
 Until technical platform is in place, we propose to iterate on a concept separately from technical implementation in this document.
 
