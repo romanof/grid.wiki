@@ -1,4 +1,4 @@
-# Signals Tree 
+## Signals Tree 
 
 As a starting implementation of the signals we would suggest simple text information - posts and comments, links, etc. The variety of content will increase overtime, but as a most common way of interacting with information currently is text and it’s slowly being displaced by video. So by using text with links, we allow both of them and from there - we can see where it goes. Also we suggest to start with a tree structure to connect the signals, since it seems to be the closest model to natural spread of electric signal through neurons. Such structure would allow for nonlinear growth and branching of signals. And seems to be much better fit than the most common “feed” linear structure. Before we’ll jump into various representations of signals tree, let’s work on definitions for it: 
 
@@ -18,54 +18,54 @@ And go through the stimulus creation flow:
 
 That visual representation of this tree is crucial for getting signals to resonate. Even though, representation doesn’t correlate with signal strength directly, it can decrease this strength significantly. That’s why we leave this representation open for evolution, using grid's input. Couple of concepts to start from:
 
-## Visual Representations
+### Visual Representations
  
-### Standard tree comments
+#### Standard tree comments
 
 Currently most common representation of the tree. Think of any blog with tree comments.
 
-![tree comments]()
+[image - tree comments]
 
-#### Pros:
+##### Pros:
 
 * neurons are already familiar with this representation - so it’ll result in a low adoption rate.
 * it seems to be the best current solution to represent text data.
 
-#### Cons:
+##### Cons:
 
 * this doesn't really represent a tree.
 * neurons already have tons of behavioral patterns associated with this representation.
  
-### Tree Root
+#### Tree Root
 
-![tree root]()
+[image - tree root]
 
-#### Pros:
+##### Pros:
 
 * neurons are also familiar with this representation, but they don’t usually use it for text information
 * this at least represents a tree root, so it should be more natural for signal distribution.
 
-#### Cons:
+##### Cons:
 
 * non trivial task to display text information in such representation. 
 * Should be a well thought UX to allow for a natural communication with signals.
 
-### Complete tree or the Sun
+#### Complete tree or the Sun
 
-![complete tree]()
+[image - complete tree]
 
-#### Pros:
+##### Pros:
 
 * it seems to be the closest representation of how the actual tree looks and how we imagine spread of electrical signal through neurons.
 * it’s not a commonly used representation of text data, so neurons will be fresh and open-minded about interaction with it = there’s very little psychological patterns that correlate this representation and text information.
 
-#### Cons:
+##### Cons:
 
 * huge adoption problems.
 * no easy UX solutions.
 * not natural flow of interaction with text information.
 
-# Star
+## Star
 
 We have decided to call this feature a “star” even though it represents grid itself. Since we’re already using term grid in many places, we simply wanted to avoid the confusion and enforce the separation of concepts.
 
@@ -73,7 +73,7 @@ So this star is one of the major tools to explore grid and to represent your cur
 
 Also since we consider it a major tool to interact with grid - we want to put it on a main page and allocate a significant amount of space for it there.
 
-![star]()
+[image - star]
 
 * Red (i didn’t have a red marked so they are pink) - they represent a node on this sketch. All neurons are connected to each other. They have strong or weak connections but they are bounded by the same signals. As an example we can use group of people that are interested in the similar field of study and helping each other to explore it.
 * Yellow - singular connections, that don’t necessarily create a node, but already resonate with you or other neurons in your grid on a certain signals. 
@@ -86,11 +86,11 @@ There’s some more additional notes on a star structure:
 * all Light Blue neurons should have outgoing connections displayed without showing connected neurons. So you wouldn’t be overwhelmed with information, but you’d still see their potential.
 * you can obviously be a part of multiple nodes. So on a Star you would be represented as a connection point of multiple nodes.
 
-# Clouds
+## Clouds
 
 “Star” feature allows to explore grid through resonating neurons. “Clouds” is designed to provide exploration through resonating signals. Signals will be tagged as it was described above. Grid will use those tags to build the clouds (implementation is a simple tag cloud system). 
 
-![cloud]()
+[image - cloud]
 
 Interaction flow: 
 
@@ -98,7 +98,7 @@ Interaction flow:
 * tap on the cloud => the list of stimuluses ordered by the amount of signals on this stimulus
 * tap on stimulus in the list of stimuluses => move to the tree of signals.
 
-# Notifications
+## Notifications
 
 As another most common way of exploration, grid will use activity notification feed as it’s used on most of current social networks. This feed will be limited to notification on signals where this neuron was actively participating, to encourage other ways of exploration described above.
 
@@ -106,7 +106,7 @@ As another most common way of exploration, grid will use activity notification f
 
 As grid will generate more and more data, we should enable simple indexing of content and allow neurons to use index data search as another way of exploration (implementation: any existing search engine). Also it can be used to attract interest to grids signals from the outside (allow google to index grid). 
 
-# Synapses
+## Synapses
 
 Neurons will build synapses by resonating with other signals (implementation: think of a simple “like” button, but called “resonate”). When you resonate on a signal, you build a new synapse with its creator. Depending on a strength of the signal different amount of synapses will be built:
 
@@ -116,7 +116,7 @@ Also any signal will automatically resonate with a signal that triggered it. Tha
 
 This way neuron will build its own neurons net represented in a Star and gain neuron strength (see Regulation).
 
-# Regulation
+## Regulation
 
 We want to develop grid as an independent organism, that’s why, as one of the core abilities, it should learn how to self-regulate. With any regulation process - first we should understand what should be a target of this regulation. Lets go through the main components of grid: neurons, signals, nodes and grid itself. 
 
@@ -131,7 +131,7 @@ Are strength and amount on neurons dependent or can they regulate each other? - 
 
 So it brings us to a relatively simple math model, described below.
 
-## Math model
+#### Math model
 
 We know that neuron can:
 
@@ -141,7 +141,7 @@ We know that neuron can:
 Lets define impacts of those  actions:
 
 * most simple actions: generate signal, synapse or give power. 
-** Lets assume those have equal impacts. (?)
+   * Lets assume those have equal impacts. (?)
 * generating stimulus is stronger than previous.
 * creating new neuron is the strongest.
 
@@ -149,23 +149,23 @@ Can we describe this with a simple math function? - Yes, Lets pick degree functi
 
 We propose to start with exp base equal to 3 (even though 3.14 or 1.62 look delicious). Then there is a function:
 
-![regulation func]()
+[image - regulation func]
 
 * singal:
-** you build 1 synapse, when you resonate on a signal.
-** you give 1 power to creator of signal, when you resonate with it.
-** you use 1 power to generate a signal.
+   * you build 1 synapse, when you resonate on a signal.
+   * you give 1 power to creator of signal, when you resonate with it.
+   * you use 1 power to generate a signal.
 * stimulus:
-** you build 3 synapses, when you resonate on a stimulus.
-** you give 3 power to creator of stimulus, when you resonate with it.
-** you use 3 power to generate a stimulus.
+   * you build 3 synapses, when you resonate on a stimulus.
+   * you give 3 power to creator of stimulus, when you resonate with it.
+   * you use 3 power to generate a stimulus.
 * you use 9 synapses to invite new neuron.
 
 So currently problem of regulation of the hole grid is simplified to regulating a single base number - N, and potentially changing the math function.
 
 Also we will give 1 free signal per day to a neuron that didn’t build any synapses to allow its growth and prevent “dead” neurons (?).
 
-# Neurons
+## Neurons
 
 We want to encourage selfishness and altruism in our contributors. Basically we want to develop their desire to act for the greater good and develop themselves as a part of this process. Here’s some details that will help to achieve that:
 
@@ -173,7 +173,7 @@ We want to encourage selfishness and altruism in our contributors. Basically we 
 * no images or profile pictures. We may consider simple icons to identify gender, age, etc. Or simply a neuron icon.
 * we may allow links to personal information in profiles, if you really want to know who are you talking to. (?)
 
-# Onboarding
+## Onboarding
 
 Grid as a system should mimic living organism. So as any newly born organism, it’ll require certain time to grow and mature. That’s why onboarding new neurons to grid should increase gradually according to its development process. 
 
