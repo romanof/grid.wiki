@@ -24,7 +24,7 @@ That visual representation of this tree is crucial for getting signals to resona
 
 Currently most common representation of the tree. Think of any blog with tree comments.
 
-
+![tree comments](https://www.dropbox.com/s/pjmfag1ui488t2e/IMG_1637.JPG?dl=0)
 
 #### Pros:
 
