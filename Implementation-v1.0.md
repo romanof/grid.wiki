@@ -24,7 +24,7 @@ That visual representation of this tree is crucial for getting signals to resona
 
 Currently most common representation of the tree. Think of any blog with tree comments.
 
-![tree comments](https://s3-us-west-1.amazonaws.com/romanof.grid/tree-comments.jpg)
+![tree comments](https://s3-us-west-1.amazonaws.com/romanof.grid.wiki.images/tree-comments.jpg)
 
 ##### Pros:
 
@@ -38,7 +38,7 @@ Currently most common representation of the tree. Think of any blog with tree co
  
 #### Tree Root
 
-![tree root](https://s3-us-west-1.amazonaws.com/romanof.grid/tree-root-comments.jpg)
+![tree root](https://s3-us-west-1.amazonaws.com/romanof.grid.wiki.images/tree-root.jpg)
 
 ##### Pros:
 
@@ -52,7 +52,7 @@ Currently most common representation of the tree. Think of any blog with tree co
 
 #### Complete tree or the Sun
 
-![complete tree](https://s3-us-west-1.amazonaws.com/romanof.grid/full-tree-comments.jpg)
+![complete tree](https://s3-us-west-1.amazonaws.com/romanof.grid.wiki.images/full-tree.jpg)
 
 ##### Pros:
 
@@ -73,7 +73,7 @@ So this star is one of the major tools to explore grid and to represent your cur
 
 Also since we consider it a major tool to interact with grid - we want to put it on a main page and allocate a significant amount of space for it there.
 
-![star](https://s3-us-west-1.amazonaws.com/romanof.grid/star.jpg)
+![star](https://s3-us-west-1.amazonaws.com/romanof.grid.wiki.images/star.jpg)
 
 * Red (i didn’t have a red marked so they are pink) - they represent a node on this sketch. All neurons are connected to each other. They have strong or weak connections but they are bounded by the same signals. As an example we can use group of people that are interested in the similar field of study and helping each other to explore it.
 * Yellow - singular connections, that don’t necessarily create a node, but already resonate with you or other neurons in your grid on a certain signals. 
@@ -90,11 +90,11 @@ There’s some more additional notes on a star structure:
 
 “Star” feature allows to explore grid through resonating neurons. “Clouds” is designed to provide exploration through resonating signals. Signals will be tagged as it was described above. Grid will use those tags to build the clouds (implementation is a simple tag cloud system). 
 
-![cloud](https://s3-us-west-1.amazonaws.com/romanof.grid/star.jpg)
+![cloud](https://s3-us-west-1.amazonaws.com/romanof.grid.wiki.images/clouds.jpg)
 
 Interaction flow: 
 
-![cloud to tree flow](https://s3-us-west-1.amazonaws.com/romanof.grid/cloud2tree-flow.jpg)
+![cloud to tree flow](https://s3-us-west-1.amazonaws.com/romanof.grid.wiki.images/cloud2tree-flow.jpg)
 
 * cloud name = tag + number of new signals on this tag
 * tap on the cloud => the list of stimuluses ordered by the amount of signals on this stimulus
@@ -151,7 +151,7 @@ Can we describe this with a simple math function? - Yes, Lets pick degree functi
 
 We propose to start with exp base equal to 3 (even though 3.14 or 1.62 look delicious). Then there is a function:
 
-![regulation func](https://s3-us-west-1.amazonaws.com/romanof.grid/regulation-function.jpg)
+![regulation func](https://s3-us-west-1.amazonaws.com/romanof.grid.wiki.images/regulation-func.jpg)
 
 * singal:
    * you build 1 synapse, when you resonate on a signal.
